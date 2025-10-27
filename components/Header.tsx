@@ -19,7 +19,7 @@ export default function Header() {
   }, [])
 
   useEffect(() => {
-    function onKey(e: KeyboardEvent) {
+    const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setMenuOpen(false)
     }
     if (menuOpen) document.addEventListener("keydown", onKey)
@@ -59,21 +59,22 @@ export default function Header() {
         // Choose the entry with largest intersectionRatio that is intersecting
         let best: IntersectionObserverEntry | null = null
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            if (!best || entry.intersectionRatio > best.intersectionRatio) {
-              best = entry
-            }
+          if (entry.isIntersecting && (!best || entry.intersectionRatio > best.intersectionRatio)) {
+            best = entry
           }
         })
 
-        if (best && best.target && (best.target as HTMLElement).id) {
-          const id = (best.target as HTMLElement).id
-          // Keep in sync with current active state
-          setActive((prev) => (prev === id ? prev : id))
-          try {
-            history.replaceState(null, "", `#${id}`)
-          } catch (e) {
-            // ignore history errors in some platforms
+        if (best) {
+          const target = best.target as HTMLElement
+          if (target && target.id) {
+            const { id } = target
+            // Keep in sync with current active state
+            setActive((prev) => (prev === id ? prev : id))
+            try {
+              history.replaceState(null, "", `#${id}`)
+            } catch (e) {
+              // ignore history errors in some platforms
+            }
           }
         }
       },
