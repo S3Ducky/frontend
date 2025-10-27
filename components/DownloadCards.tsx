@@ -91,7 +91,7 @@ function DownloadCard({
               })}
               asChild
             >
-              <a href={dl.href}>
+              <a href={dl.href} target="_blank" rel="noopener noreferrer">
                 <Download className="w-5 h-5 mr-2" />
                 {dl.label}
               </a>
@@ -175,18 +175,10 @@ export default function DownloadCards() {
   const cards = getCards(theme, RELEASE_VERSION, BASE_URL);
 
   return (
-    <section id="download" className="py-20 px-4 theme-transition">
-      <div className="container mx-auto max-w-6xl">
-        <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center theme-transition">Ready to Get Started?</h2>
-        <p className="text-lg text-muted-foreground mb-8 text-center theme-transition">
-          Download S3Ducky now and start managing your S3 buckets with ease
-        </p>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {cards.map((card, idx) => (
-            <DownloadCard key={card.name} {...card} theme={theme} />
-          ))}
-        </div>
-      </div>
-    </section>
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+      {cards.map((card, _idx) => (
+        <DownloadCard key={card.name} {...card} theme={theme} />
+      ))}
+    </div>
   )
 } 

@@ -1,0 +1,229 @@
+   Γû▓ Next.js 15.2.4
+
+   Creating an optimized production build ...
+2025-10-26T23:58:03.856Z next:build:webpack-build using separate compiler workers
+2025-10-26T23:58:06.329Z next:jsconfig-paths-plugin tsconfig.json or jsconfig.json paths: { '@/*': [ './*' ] }
+2025-10-26T23:58:06.332Z next:jsconfig-paths-plugin resolved baseUrl: { baseUrl: 'D:\\frontend', isImplicit: true }
+2025-10-26T23:58:06.357Z next:jsconfig-paths-plugin tsconfig.json or jsconfig.json paths: { '@/*': [ './*' ] }
+2025-10-26T23:58:06.357Z next:jsconfig-paths-plugin resolved baseUrl: { baseUrl: 'D:\\frontend', isImplicit: true }
+2025-10-26T23:58:06.419Z next:jsconfig-paths-plugin tsconfig.json or jsconfig.json paths: { '@/*': [ './*' ] }
+2025-10-26T23:58:06.419Z next:jsconfig-paths-plugin resolved baseUrl: { baseUrl: 'D:\\frontend', isImplicit: true }
+2025-10-26T23:58:06.592Z next:build:webpack-build starting compiler server
+2025-10-26T23:58:06.593Z next:build:webpack-build starting server compiler
+2025-10-26T23:58:07.159Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-route-loader
+2025-10-26T23:58:07.163Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-app-loader
+2025-10-26T23:58:07.163Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-app-loader
+2025-10-26T23:58:07.226Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-route-loader
+2025-10-26T23:58:07.231Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-route-loader
+2025-10-26T23:58:07.234Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-route-loader
+2025-10-26T23:58:07.237Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-app-loader
+2025-10-26T23:58:07.238Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-app-loader
+2025-10-26T23:58:07.240Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-app-loader
+2025-10-26T23:58:07.241Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-app-loader
+2025-10-26T23:58:07.242Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-app-loader
+2025-10-26T23:58:07.243Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-app-loader
+2025-10-26T23:58:07.283Z next:jsconfig-paths-plugin moduleName did not match any paths pattern @opentelemetry/api
+2025-10-26T23:58:07.322Z next:jsconfig-paths-plugin moduleName did not match any paths pattern @opentelemetry/api
+2025-10-26T23:58:07.394Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.395Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/static.edge
+2025-10-26T23:58:07.400Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.400Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/static.edge
+2025-10-26T23:58:07.448Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/static.edge
+2025-10-26T23:58:07.449Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.449Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/client.edge
+2025-10-26T23:58:07.450Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/static.edge
+2025-10-26T23:58:07.450Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.451Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/client.edge
+2025-10-26T23:58:07.478Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.479Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.481Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.481Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.490Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\theme-provider
+2025-10-26T23:58:07.490Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ScrollToTop
+2025-10-26T23:58:07.490Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\toaster
+2025-10-26T23:58:07.491Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.536Z next:jsconfig-paths-plugin moduleName did not match any paths pattern @opentelemetry/api
+2025-10-26T23:58:07.537Z next:jsconfig-paths-plugin moduleName did not match any paths pattern @opentelemetry/api
+2025-10-26T23:58:07.544Z next:jsconfig-paths-plugin moduleName did not match any paths pattern server-only
+2025-10-26T23:58:07.547Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\theme-provider
+2025-10-26T23:58:07.547Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ScrollToTop
+2025-10-26T23:58:07.547Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\toaster
+2025-10-26T23:58:07.549Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.551Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\theme-provider
+2025-10-26T23:58:07.553Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\theme-provider
+2025-10-26T23:58:07.554Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ScrollToTop
+2025-10-26T23:58:07.555Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ScrollToTop
+2025-10-26T23:58:07.556Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\toaster
+2025-10-26T23:58:07.557Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\toaster
+2025-10-26T23:58:07.558Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.559Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.588Z next:jsconfig-paths-plugin moduleName did not match any paths pattern server-only
+2025-10-26T23:58:07.597Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.598Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.598Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.598Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.600Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.600Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.600Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.600Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.603Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.603Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.604Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.604Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:07.687Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.688Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.688Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.688Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.688Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.688Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.688Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.689Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.689Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.689Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.689Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.689Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.689Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.690Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.690Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.690Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.690Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.690Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.690Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.691Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.697Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.697Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.697Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.697Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.698Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.698Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.698Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.698Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.698Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.698Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.698Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.698Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.698Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.699Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.699Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.699Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.699Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.699Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.699Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.699Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.707Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.707Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.708Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.708Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.708Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.708Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.708Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.708Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.708Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.709Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.709Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.709Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.709Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.709Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.709Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.710Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.710Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.710Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.710Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.710Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.718Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.718Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.718Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.718Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.718Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.719Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.719Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.719Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.719Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.719Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.719Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.720Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.720Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.720Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.720Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.720Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.720Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.721Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.721Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.721Z next:jsconfig-paths-plugin moduleName did not match any paths pattern next-flight-client-entry-loader
+2025-10-26T23:58:07.785Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\card
+2025-10-26T23:58:07.787Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\card
+2025-10-26T23:58:07.789Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\badge
+2025-10-26T23:58:07.790Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\badge
+2025-10-26T23:58:07.791Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\button
+2025-10-26T23:58:07.791Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\button
+2025-10-26T23:58:07.792Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\Header
+2025-10-26T23:58:07.793Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\Header
+2025-10-26T23:58:07.794Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\DownloadCards
+2025-10-26T23:58:07.795Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\DownloadCards
+2025-10-26T23:58:07.796Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\hooks\use-toast
+2025-10-26T23:58:07.796Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\toast
+2025-10-26T23:58:07.797Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\toast
+2025-10-26T23:58:07.799Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\badge
+2025-10-26T23:58:07.801Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\badge
+2025-10-26T23:58:07.803Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\card
+2025-10-26T23:58:07.803Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\card
+2025-10-26T23:58:07.804Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\button
+2025-10-26T23:58:07.805Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\button
+2025-10-26T23:58:07.806Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\Header
+2025-10-26T23:58:07.807Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\Header
+2025-10-26T23:58:07.808Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\DownloadCards
+2025-10-26T23:58:07.809Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\DownloadCards
+2025-10-26T23:58:07.840Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/client.edge
+2025-10-26T23:58:07.841Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/client.edge
+2025-10-26T23:58:07.843Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\toast
+2025-10-26T23:58:07.844Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\toast
+2025-10-26T23:58:07.846Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\hooks\use-toast
+2025-10-26T23:58:07.856Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\hooks\use-toast
+2025-10-26T23:58:07.857Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\hooks\use-toast
+2025-10-26T23:58:07.901Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\button
+2025-10-26T23:58:07.902Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.902Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.902Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.903Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\button
+2025-10-26T23:58:07.904Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.904Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.904Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.907Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\button
+2025-10-26T23:58:07.907Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.907Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.907Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.909Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\button
+2025-10-26T23:58:07.910Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.910Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.911Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.922Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\button
+2025-10-26T23:58:07.922Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\button
+2025-10-26T23:58:07.926Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\button
+2025-10-26T23:58:07.927Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\button
+2025-10-26T23:58:07.928Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\card
+2025-10-26T23:58:07.929Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\card
+2025-10-26T23:58:07.930Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\card
+2025-10-26T23:58:07.931Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\components\ui\card
+2025-10-26T23:58:07.934Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.934Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.938Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.939Z next:jsconfig-paths-plugin skipping request as it is an absolute path D:\frontend\lib\utils
+2025-10-26T23:58:07.967Z next:jsconfig-paths-plugin skipping request as it is inside node_modules ../shared/lib/image-external
+2025-10-26T23:58:08.000Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/client.edge
+2025-10-26T23:58:08.000Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/client.edge
+2025-10-26T23:58:08.009Z next:jsconfig-paths-plugin skipping request as it is inside node_modules ../shared/lib/image-external
+2025-10-26T23:58:08.157Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:08.158Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:08.159Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:08.160Z next:jsconfig-paths-plugin moduleName did not match any paths pattern react-server-dom-webpack/server.edge
+2025-10-26T23:58:08.779Z next:build:webpack-build server compiler finished 2186ms
+Failed to compile.
+
+./app/page.tsx + 18 modules
+Unexpected end of JSON input
+
+./app/layout.tsx + 1 modules
+Unexpected end of JSON input
+
+
+> Build failed because of webpack errors
