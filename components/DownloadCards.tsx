@@ -91,7 +91,7 @@ function DownloadCard({
               })}
               asChild
             >
-              <a href={dl.href}>
+              <a href={dl.href} target="_blank" rel="noopener noreferrer">
                 <Download className="w-5 h-5 mr-2" />
                 {dl.label}
               </a>
@@ -182,7 +182,7 @@ export default function DownloadCards() {
           Download S3Ducky now and start managing your S3 buckets with ease
         </p>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {cards.map((card, idx) => (
+          {cards.map((card, _idx) => (
             <DownloadCard key={card.name} {...card} theme={theme} />
           ))}
         </div>
